@@ -1,0 +1,8 @@
+{
+    "REQ": {
+        "menu": [["method", "method"],["data", "data.decode('utf-8')"],["path", "path"],["headers", "headers"],["values", "values"]]
+    },
+    "TRUE_FALSE": {
+        "menu": [["关闭", "False"], ["开启", "True"]]
+    }
+}

@@ -1,0 +1,56 @@
+{
+  "name": {
+    "zh-cn": "行空板网页服务器",
+    "en": "unihiker Web Server"
+  },
+  "description": {
+    "zh-cn": "在行空板上部署网页后端",
+    "en": "Deploy web backend on unihiker"
+  },
+  "author": "mengchangfeng",
+  "email": "1400720874@qq.com",
+  "license": "MIT",
+  "isBoard": false,
+  "id": "unihiker_Web_Server",
+  "platform": [
+    "win",
+    "mac",
+    "web",
+    "linux"
+  ],
+  "version": "0.1.0",
+  "asset": {
+    "python": {
+      "dir": "python/",
+      "main": "main.ts",
+      "dependencies": {
+
+      },
+      "files": [
+        "_images/featured.png",
+        "_images/icon.svg",
+        "_locales/zh-cn.json",
+        "_menus/index.json",
+        "libraries/libraries.zip"
+      ]
+    },
+    "arduinoC": {
+      "dir": "arduinoC/",
+      "version": "0.0.1",
+      "board": [
+        "esp32s3bit",
+        "esp32",
+        "esp32s3",
+        "esp32c3",
+        "esp32s2"
+      ],
+      "main": "main.ts",
+      "dependencies": {
+      },
+      "files": [
+        "_locales/zh-cn.json",
+        "_menus/index.json"
+      ]
+    }
+  }
+}

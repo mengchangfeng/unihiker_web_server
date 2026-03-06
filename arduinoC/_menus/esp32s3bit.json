@@ -1,0 +1,5 @@
+{
+    "TRUE_FALSE": {
+        "menu": [["关闭", "false"],["开启", "true"]]
+    }
+}
