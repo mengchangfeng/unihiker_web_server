@@ -139,7 +139,7 @@ namespace K10WebServer {
         let hwInitCode = "delay(1000);\n\t";
         hwInitCode += "k10.initSDFile();\n";
         if (video === "true") {
-            hwInitCode += "\tk10.initBgCamerImage();\n\tk10.setBgCamerImage(false);";
+            hwInitCode += "\tif (esp_camera_sensor_get() == NULL) {\n\t\tk10.initBgCamerImage();\n\t}\n\tk10.setBgCamerImage(false);";
         }
         Generator.addSetup("k10_hardware_protect_init", hwInitCode);
 
