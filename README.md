@@ -455,6 +455,7 @@ fetch('http://192.168.1.100:5000/data')
 
 ## 📝 更新日志
 
+- **v0.1.2** - 统一 ArduinoC 头文件生成器 ID，避免与其他 K10 扩展组合时重复生成 `include`
 - **v0.1.0** - 初始版本
   - Python版本：Flask服务器 + 视频流支持
   - ArduinoC版本：ESP-IDF服务器 + SD卡文件服务

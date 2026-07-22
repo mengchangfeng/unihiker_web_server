@@ -18,7 +18,7 @@
     "web",
     "linux"
   ],
-  "version": "0.1.0",
+  "version": "0.1.2",
   "asset": {
     "python": {
       "dir": "python/",
@@ -36,7 +36,7 @@
     },
     "arduinoC": {
       "dir": "arduinoC/",
-      "version": "0.0.1",
+      "version": "0.1.2",
       "board": [
         "esp32s3bit",
         "esp32",

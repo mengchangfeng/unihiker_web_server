@@ -11,11 +11,11 @@ namespace K10WebServer {
         let file = parameter.FILE.code;
         let video = parameter.VIDEO.code.replace(/["']/g, ""); 
 
-        Generator.addInclude("inc_httpd", "#include <esp_http_server.h>");
-        Generator.addInclude("inc_sd", "#include <SD.h>");
-        Generator.addInclude("inc_vector", "#include <vector>");
+        Generator.addInclude("include_esp_http_server_h", "#include <esp_http_server.h>");
+        Generator.addInclude("include_SD_h", "#include <SD.h>");
+        Generator.addInclude("include_vector", "#include <vector>");
         if (video === "true") {
-            Generator.addInclude("inc_camera", "#include <esp_camera.h>");
+            Generator.addInclude("include_esp_camera_h", "#include <esp_camera.h>");
         }
 
         let coreCode = [
